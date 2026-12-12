@@ -1,6 +1,6 @@
 ## Hi, I'm Reham 👋
 
-**Mobile Developer (Flutter)** from Palestine, with an MBA in Artificial Intelligence.
+**Junior Mobile Developer (Flutter)** from Palestine, with an MBA in Artificial Intelligence.
 
 I build mobile apps with Flutter and Firebase, turning Figma designs into pixel-perfect screens with full Arabic and English (RTL/LTR) support.
 
